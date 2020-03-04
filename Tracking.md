@@ -1,4 +1,4 @@
-# pds.tracking
+## pds.tracking
 New method for [eye] tracking to replace device-centric standard (e.g. pds.eyelink, etc)
 
 * enable/disable by setting p.trial.tracking.use (default==true)
@@ -17,7 +17,7 @@ New method for [eye] tracking to replace device-centric standard (e.g. pds.eyeli
   * utilizing all the same presentation functionality of the real experimental flow
   * GUI figure during calibration for online evaluation of sampled data points & calibration state
 
-### Usage
+## Usage
 * After beginning experiment, enter pause state by pressing [p] key (as normal)
 * From command window, execute
   `pds.tracking.runCalibrationTrial(p)`
