@@ -1,7 +1,7 @@
 # Basic overview
 Lots to explain...gotta start somewhere.
 
-[_[footnote about previous versions]_](https://github.com/czuba/PLDAPS/wiki/Home/_edit#note-about-previous-versions-ie-pre-gldraw-branch)
+[_[footnote about previous versions]_](https://github.com/czuba/PLDAPS/wiki#note-about-previous-versions)
 
 
 # System requirements
@@ -21,7 +21,8 @@ Compatible with any machine capable of running a recent Matlab version, but...
   * Largely untested... #noLifeguardOnDuty
 
 # Linux machine configuration
-Hardware recommendations [circa 2020]
+## Hardware recommendations [circa 2020]
+* ProPixx Projector
 
 ## System setup
 ### Recommended installation sequence & setup script
@@ -43,11 +44,12 @@ Hardware recommendations [circa 2020]
 **_!Caution!_** As of 2020, most/all scripts in PLDAPS/testsuite are quite outdated
 
 ## Display calibration
-`calibDisplay_pldaps`
+`calibDisplay_pldaps` 
 * 
 
 
 ***
-##### Note about previous versions (i.e. pre-`glDraw` branch)
+##### Note about previous versions
+i.e. HukLab `openreception` branch
 * Simplifications to saved data structure
 * Overlay functionality changes
