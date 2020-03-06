@@ -1,14 +1,9 @@
-#PLDAPS
-
-***
+# Basic overview
 Lots to explain...gotta start somewhere.
-***
 
-## Basic overview
+# System requirements
 
-## System requirements
-
-### OS
+## OS
 Compatible with any machine capable of running a recent Matlab version, but...
 [[experimental-grade operation only possible on Linux]]
 
@@ -22,11 +17,15 @@ Compatible with any machine capable of running a recent Matlab version, but...
 **Windows**
   * Largely untested... #noLifeguardOnDuty
 
-## Linux machine configuration
+# Linux machine configuration
 Hardware recommendations [circa 2020]
 
-### System setup
-#### Recommended installation sequence & setup script
-#### Configuring `rigPrefs`
+## System setup
+### Recommended installation sequence & setup script
+### Configuring `rigPrefs`
 
-## Performance testing
+# Performance testing
+**_!Caution!_** As of 2020, most/all scripts in PLDAPS/testsuite are quite outdated
+
+## Display calibration
+`calibDisplay_pldaps`
